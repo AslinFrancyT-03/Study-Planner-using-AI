@@ -1,0 +1,16 @@
+{
+  "name": "ai-study-planner-root",
+  "version": "1.0.0",
+  "description": "Root for AI Study Planner to run both frontend and backend",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "npx serve -s ./ -l 3000",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "sync": "git add . && git commit -m \"Auto-update from AI Mentor\" && git push origin main"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
